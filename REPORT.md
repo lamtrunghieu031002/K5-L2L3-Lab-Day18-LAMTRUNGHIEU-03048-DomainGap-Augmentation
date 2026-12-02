@@ -4,7 +4,7 @@ Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự
 
 Mã số: 03048
 Link fork GitHub: https://github.com/lamtrunghieu031002/K5-L2L3-Lab-Day18-LAMTRUNGHIEU-03048-DomainGap-Augmentation
-Nơi train và thiết bị (CPU/GPU): …
+Nơi train và thiết bị (CPU/GPU): Google Colab, GPU T4
 
 ## 1. Dữ liệu và rà nhãn
 
