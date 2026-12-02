@@ -1,0 +1,10 @@
+{
+  "note": "Giữ thu3, thêm một bản sao FDA cho ảnh mô phỏng để mượn màu ảnh thật, kỳ vọng thu hẹp domain gap.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "style": "fda", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
